@@ -1,6 +1,6 @@
 {
-  "version_code": 2,
-  "version": "1.0.1",
-  "notes": "新增固定更新地址，支持启动后检查更新及设置页手动检查更新。",
-  "download_url": "https://raw.githubusercontent.com/xiongxiongfei42-cpu/dual-agent-monitor/main/app-1.0.1.apk"
+  "version_code": 3,
+  "version": "1.0.2",
+  "notes": "新增密钥粘贴按钮，支持显示/隐藏粘贴及已保存的密钥；模型改为下拉选择，切换模型时保留原密钥。",
+  "download_url": "https://raw.githubusercontent.com/xiongxiongfei42-cpu/dual-agent-monitor/main/app-1.0.2.apk"
 }

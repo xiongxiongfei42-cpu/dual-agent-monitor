@@ -5,14 +5,15 @@
 - 事件监控：执行智能体评估模拟事件，监控智能体独立复核。
 - 20 项应用内按键测试：包括长按去重、组合键过滤和故障注入。
 - 本地演示：无需 API 密钥即可体验。
-- DeepSeek AI：使用用户自己的密钥，密钥由 Android Keystore 加密保存。
+- DeepSeek AI：使用用户自己的密钥，支持粘贴、显示和隐藏，密钥由 Android Keystore 加密保存。
+- 模型选择：在设置页下拉选择 DeepSeek Flash 或 DeepSeek V4 Pro，保存后用于后续 AI 任务。
 - 更新提醒：启动后检查新版本，并在设置页提供手动检查入口。
 
 ## 安装
 
-Android 8.0 及以上。[点击下载安卓 APK](https://raw.githubusercontent.com/xiongxiongfei42-cpu/dual-agent-monitor/main/app-1.0.1.apk)，将其传到手机后打开安装。
+Android 8.0 及以上。[点击下载安卓 APK](https://raw.githubusercontent.com/xiongxiongfei42-cpu/dual-agent-monitor/main/app-1.0.2.apk)，将其传到手机后打开安装。
 
-当前版本：1.0.1，版本编号：2。
+当前版本：1.0.2，版本编号：3。
 
 第一次使用可选择“本地演示”；使用 AI 功能时，在“设置”中填写自己的 DeepSeek API 密钥。
 
