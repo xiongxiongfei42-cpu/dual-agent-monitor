@@ -10,7 +10,7 @@
 
 ## 安装
 
-Android 8.0 及以上。前往本仓库的 Releases 下载 APK，将其传到手机后打开安装。
+Android 8.0 及以上。[点击下载安卓 APK](https://raw.githubusercontent.com/xiongxiongfei42-cpu/dual-agent-monitor/main/app-1.0.1.apk)，将其传到手机后打开安装。
 
 当前版本：1.0.1，版本编号：2。
 
